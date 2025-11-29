@@ -1,0 +1,254 @@
+{
+  "RSRUSDT": {
+    "symbol": "RSRUSDT",
+    "entry": 0.003679,
+    "sl": 0.0037090986225,
+    "tp": 0.003618802755,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:49:54.615207+00:00"
+  },
+  "SKLUSDT": {
+    "symbol": "SKLUSDT",
+    "entry": 0.01521,
+    "sl": 0.015295769062499999,
+    "tp": 0.015038461875,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:49:57.958104+00:00"
+  },
+  "SANDUSDT": {
+    "symbol": "SANDUSDT",
+    "entry": 0.17461,
+    "sl": 0.1756957289625,
+    "tp": 0.17243854207499998,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:01.528713+00:00"
+  },
+  "ALICEUSDT": {
+    "symbol": "ALICEUSDT",
+    "entry": 0.241,
+    "sl": 0.24272630249999996,
+    "tp": 0.23754739500000005,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:06.525820+00:00"
+  },
+  "NKNUSDT": {
+    "symbol": "NKNUSDT",
+    "entry": 0.01482,
+    "sl": 0.014904598574999999,
+    "tp": 0.014650802850000002,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:12.981710+00:00"
+  },
+  "MASKUSDT": {
+    "symbol": "MASKUSDT",
+    "entry": 0.7011,
+    "sl": 0.70551107925,
+    "tp": 0.6922778414999998,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:17.637232+00:00"
+  },
+  "GALAUSDT": {
+    "symbol": "GALAUSDT",
+    "entry": 0.00861,
+    "sl": 0.008665930799999999,
+    "tp": 0.0084981384,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:22.443814+00:00"
+  },
+  "ARPAUSDT": {
+    "symbol": "ARPAUSDT",
+    "entry": 0.01551,
+    "sl": 0.015606699449999997,
+    "tp": 0.015316601100000004,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:26.057327+00:00"
+  },
+  "PEOPLEUSDT": {
+    "symbol": "PEOPLEUSDT",
+    "entry": 0.01071,
+    "sl": 0.0107822634375,
+    "tp": 0.010565473125000002,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:31.281679+00:00"
+  },
+  "IMXUSDT": {
+    "symbol": "IMXUSDT",
+    "entry": 0.367,
+    "sl": 0.36970626074999996,
+    "tp": 0.36158747850000006,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:44.051300+00:00"
+  },
+  "API3USDT": {
+    "symbol": "API3USDT",
+    "entry": 0.5639,
+    "sl": 0.567598407375,
+    "tp": 0.5565031852499999,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:45.558122+00:00"
+  },
+  "OPUSDT": {
+    "symbol": "OPUSDT",
+    "entry": 0.377,
+    "sl": 0.379234772625,
+    "tp": 0.37253045475,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:55.646091+00:00"
+  },
+  "SPELLUSDT": {
+    "symbol": "SPELLUSDT",
+    "entry": 0.0002729,
+    "sl": 0.000274521442125,
+    "tp": 0.0002696571157500001,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:50:59.169801+00:00"
+  },
+  "TUSDT": {
+    "symbol": "TUSDT",
+    "entry": 0.01169,
+    "sl": 0.011755174649999998,
+    "tp": 0.011559650700000005,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:07.237096+00:00"
+  },
+  "HIGHUSDT": {
+    "symbol": "HIGHUSDT",
+    "entry": 0.242,
+    "sl": 0.243629003625,
+    "tp": 0.23874199274999997,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:08.308968+00:00"
+  },
+  "TRUUSDT": {
+    "symbol": "TRUUSDT",
+    "entry": 0.01346,
+    "sl": 0.013540516875,
+    "tp": 0.013298966249999999,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:16.019274+00:00"
+  },
+  "XVSUSDT": {
+    "symbol": "XVSUSDT",
+    "entry": 4.145,
+    "sl": 4.168473195,
+    "tp": 4.098053609999999,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:23.363502+00:00"
+  },
+  "BLURUSDT": {
+    "symbol": "BLURUSDT",
+    "entry": 0.04048,
+    "sl": 0.040741910775,
+    "tp": 0.039956178450000004,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:24.841370+00:00"
+  },
+  "SUIUSDT": {
+    "symbol": "SUIUSDT",
+    "entry": 1.6422,
+    "sl": 1.659666168375,
+    "tp": 1.6072676632500003,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:27.196089+00:00"
+  },
+  "UMAUSDT": {
+    "symbol": "UMAUSDT",
+    "entry": 0.915,
+    "sl": 0.9207551475,
+    "tp": 0.9034897050000001,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:28.802897+00:00"
+  },
+  "DODOXUSDT": {
+    "symbol": "DODOXUSDT",
+    "entry": 0.025086,
+    "sl": 0.02526760749,
+    "tp": 0.024722785020000002,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:44.138077+00:00"
+  },
+  "BNTUSDT": {
+    "symbol": "BNTUSDT",
+    "entry": 0.4633,
+    "sl": 0.46619498099999995,
+    "tp": 0.45751003800000006,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:45.528912+00:00"
+  },
+  "CYBERUSDT": {
+    "symbol": "CYBERUSDT",
+    "entry": 0.833,
+    "sl": 0.838509045,
+    "tp": 0.8219819099999999,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:49.477443+00:00"
+  },
+  "ARKUSDT": {
+    "symbol": "ARKUSDT",
+    "entry": 0.2815,
+    "sl": 0.28324755299999993,
+    "tp": 0.27800489400000006,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T03:51:51.105252+00:00"
+  },
+  "TRXUSDT": {
+    "symbol": "TRXUSDT",
+    "entry": 0.29012,
+    "sl": 0.2918833937625,
+    "tp": 0.28659321247499997,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T04:32:28.675819+00:00"
+  },
+  "BTCDOMUSDT": {
+    "symbol": "BTCDOMUSDT",
+    "entry": 4428.6,
+    "sl": 4456.1339535,
+    "tp": 4373.532093000002,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T04:53:25.316801+00:00"
+  },
+  "AIOUSDT": {
+    "symbol": "AIOUSDT",
+    "entry": 0.12224,
+    "sl": 0.1232989436625,
+    "tp": 0.12012211267500002,
+    "direction": "SHORT",
+    "source": "ACUM",
+    "open_time": "2025-11-18T05:04:02.298803+00:00"
+  },
+  "PAXGUSDT": {
+    "symbol": "PAXGUSDT",
+    "entry": 4023.47,
+    "sl": 3989.4506518125004,
+    "tp": 4091.5086963749986,
+    "direction": "LONG",
+    "source": "ACUM",
+    "open_time": "2025-11-18T12:30:54.186527+00:00"
+  }
+}
